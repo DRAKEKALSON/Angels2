@@ -1,0 +1,170 @@
+body {
+    margin:0;
+    font-family: 'Open Sans', sans-serif;
+    background:#fff5e6;
+}
+
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#f8c8dc;
+}
+
+.logo {
+    font-family:'Poppins', sans-serif;
+    font-size:26px;
+    font-weight:700;
+    color:#5c3a21;
+}
+
+nav a {
+    margin:0 15px;
+    text-decoration:none;
+    color:#5c3a21;
+    font-weight:500;
+}
+
+.ceo-photo img {
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.hero {
+    text-align:center;
+    padding:80px 20px;
+    background:url('https://images.unsplash.com/photo-1601979031925-424e53b6caaa') center/cover;
+    color:white;
+}
+
+.hero h1 {
+    font-size:48px;
+    font-family:'Poppins';
+}
+
+.btn {
+    padding:12px 25px;
+    background:#5c3a21;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+.gallery {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.gallery img {
+    width:300px;
+    border-radius:15px;
+}
+
+.services {
+    text-align:center;
+    padding:50px;
+}
+
+.service-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card img {
+    width:100%;
+    border-radius:15px;
+}
+
+.contact {
+    text-align:center;
+    padding:80px;
+}
+
+.whatsapp {
+    display:inline-block;
+    padding:15px 30px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    margin-top:20px;
+}
+
+footer {
+    background:#f8c8dc;
+    text-align:center;
+    padding:15px;
+    color:#5c3a21;
+}
+.about-hero, .contact-hero {
+    background:url('https://images.unsplash.com/photo-1603532648955-039310d9ed75') center/cover;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.about-content, .contact-container {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    padding:60px 10%;
+    flex-wrap:wrap;
+}
+
+.about-text, .contact-info {
+    flex:1;
+    min-width:300px;
+}
+
+.about-image img,
+.contact-image img {
+    width:100%;
+    max-width:500px;
+    border-radius:20px;
+}
+
+.about-gallery,
+.contact-gallery {
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.about-gallery img,
+.contact-gallery img {
+    width:300px;
+    border-radius:15px;
+}
+
+.whatsapp-btn {
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+#div1 img,
+ {
+    width: 250px;     /* change size here */
+    height: auto;     /* keeps image proportion */
+}
